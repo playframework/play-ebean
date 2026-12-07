@@ -100,7 +100,7 @@ lazy val plugin = project
     crossScalaVersions            := Seq(scala212Version, scala3PluginVersion),
     pluginCrossBuild / sbtVersion := {
       scalaBinaryVersion.value match {
-        case "2.12" => "1.12.9"
+        case "2.12" => "1.13.0"
         case _      => "2.1.0"
       }
     },
