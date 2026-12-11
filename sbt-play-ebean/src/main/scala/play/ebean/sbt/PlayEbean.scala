@@ -56,7 +56,7 @@ object PlayEbean extends AutoPlugin {
       libraryDependencies ++=
         Seq(
           "com.typesafe.play" %% "play-ebean"   % playEbeanVersion.value,
-          "org.glassfish.jaxb" % "jaxb-runtime" % "4.0.9"
+          "org.glassfish.jaxb" % "jaxb-runtime" % "4.0.10"
         )
     )
 
