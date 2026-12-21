@@ -46,7 +46,7 @@ object Dependencies {
     "org.playframework" %% "play-guice"           % Versions.play % Test,
     "org.playframework" %% "play-filters-helpers" % Versions.play % Test,
     "org.playframework" %% "play-test"            % Versions.play % Test,
-    "com.h2database"     % "h2"                   % "2.5.252"     % Test,
+    "com.h2database"     % "h2"                   % "2.6.260"     % Test,
     // For the tests on real databases, which apart from SQLite only run when configured
     "org.xerial"               % "sqlite-jdbc"         % "3.55.0.0"     % Test,
     "org.postgresql"           % "postgresql"          % "42.7.15"      % Test,
