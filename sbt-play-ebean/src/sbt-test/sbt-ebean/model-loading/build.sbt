@@ -8,4 +8,4 @@ scalaVersion := sys.props("scala.version")
 
 resolvers ++= Seq(Resolver.sonatypeCentralSnapshots, Resolver.ApacheMavenSnapshotsRepo)
 
-libraryDependencies += "com.h2database" % "h2" % "2.5.252"
+libraryDependencies += "com.h2database" % "h2" % "2.6.260"

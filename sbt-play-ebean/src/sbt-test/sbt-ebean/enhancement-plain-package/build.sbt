@@ -14,7 +14,7 @@ Test / scalaSource := baseDirectory.value / "tests"
 
 Test / javaSource := baseDirectory.value / "tests"
 
-libraryDependencies += "com.h2database" % "h2" % "2.5.252"
+libraryDependencies += "com.h2database" % "h2" % "2.6.260"
 
 // A plain package name (without ".*"), which must not be taken for a class
 Compile / playEbeanModels := Seq("models")
